@@ -1,6 +1,7 @@
-namespace BehavioralPatternsLab;
-
-public interface IImageLoadingStrategy
+namespace BehavioralPatternsLab
 {
-    
+    public interface IImageLoadingStrategy
+    {
+        void Load(string href);
+    }
 }

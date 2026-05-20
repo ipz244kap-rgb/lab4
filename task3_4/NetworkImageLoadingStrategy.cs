@@ -1,6 +1,12 @@
-namespace BehavioralPatternsLab;
+using System;
 
-public class NetworkImageLoadingStrategy
+namespace BehavioralPatternsLab
 {
-    
+    public class NetworkImageLoadingStrategy : IImageLoadingStrategy
+    {
+        public void Load(string href)
+        {
+            Console.WriteLine($"Завантаження зображення з мережі Інтернет: {href}");
+        }
+    }
 }

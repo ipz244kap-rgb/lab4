@@ -1,0 +1,15 @@
+C:\Users\alina\RiderProjects\lab4\task3_4\bin\Debug\net10.0\task3_4.exe
+C:\Users\alina\RiderProjects\lab4\task3_4\bin\Debug\net10.0\task3_4.deps.json
+C:\Users\alina\RiderProjects\lab4\task3_4\bin\Debug\net10.0\task3_4.runtimeconfig.json
+C:\Users\alina\RiderProjects\lab4\task3_4\bin\Debug\net10.0\task3_4.dll
+C:\Users\alina\RiderProjects\lab4\task3_4\bin\Debug\net10.0\task3_4.pdb
+C:\Users\alina\RiderProjects\lab4\task3_4\obj\Debug\net10.0\task3_4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alina\RiderProjects\lab4\task3_4\obj\Debug\net10.0\task3_4.AssemblyInfoInputs.cache
+C:\Users\alina\RiderProjects\lab4\task3_4\obj\Debug\net10.0\task3_4.AssemblyInfo.cs
+C:\Users\alina\RiderProjects\lab4\task3_4\obj\Debug\net10.0\task3_4.csproj.CoreCompileInputs.cache
+C:\Users\alina\RiderProjects\lab4\task3_4\obj\Debug\net10.0\task3_4.sourcelink.json
+C:\Users\alina\RiderProjects\lab4\task3_4\obj\Debug\net10.0\task3_4.dll
+C:\Users\alina\RiderProjects\lab4\task3_4\obj\Debug\net10.0\refint\task3_4.dll
+C:\Users\alina\RiderProjects\lab4\task3_4\obj\Debug\net10.0\task3_4.pdb
+C:\Users\alina\RiderProjects\lab4\task3_4\obj\Debug\net10.0\task3_4.genruntimeconfig.cache
+C:\Users\alina\RiderProjects\lab4\task3_4\obj\Debug\net10.0\ref\task3_4.dll

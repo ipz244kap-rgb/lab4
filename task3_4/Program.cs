@@ -10,22 +10,24 @@ namespace BehavioralPatternsLab
         {
             Console.OutputEncoding = Encoding.UTF8;
 
+            Console.WriteLine("ЗАВДАННЯ 3:\n");
+
             LightElementNode button = new LightElementNode("button", DisplayType.Inline, ClosingType.Paired, new List<string> { "btn", "btn-primary" });
             button.Add(new LightTextNode("Натисни мене"));
 
-            LightElementNode image = new LightElementNode("img", DisplayType.Inline, ClosingType.Single, new List<string> { "avatar" });
+            LightElementNode htmlImage = new LightElementNode("img", DisplayType.Inline, ClosingType.Single, new List<string> { "avatar" });
 
             button.AddEventListener("click", () => 
             {
                 Console.WriteLine("Подія 'click': Кнопку було натиснуто!");
             });
 
-            image.AddEventListener("mouseover", () => 
+            htmlImage.AddEventListener("mouseover", () => 
             {
                 Console.WriteLine("Подія 'mouseover': Мишка наведена на зображення!");
             });
 
-            image.AddEventListener("click", () => 
+            htmlImage.AddEventListener("click", () => 
             {
                 Console.WriteLine("Подія 'click': Зображення було натиснуто!");
             });
@@ -35,9 +37,25 @@ namespace BehavioralPatternsLab
             
             Console.WriteLine();
 
-            Console.WriteLine(image.OuterHTML);
-            image.TriggerEvent("mouseover");
-            image.TriggerEvent("click");
+            Console.WriteLine(htmlImage.OuterHTML);
+            htmlImage.TriggerEvent("mouseover");
+            htmlImage.TriggerEvent("click");
+
+
+            Console.WriteLine("\n\nЗАВДАННЯ 4:\n");
+            
+            LightImageNode localImage = new LightImageNode("C:/Images/avatar.png");
+            LightImageNode networkImage = new LightImageNode("https://ua.korrespondent.net/ukraine/4461238-znamenytyi-kit-stepan-dopomahaie-tvarynam-v-ukraini");
+
+            Console.WriteLine(localImage.OuterHTML);
+            localImage.Load();
+
+            Console.WriteLine();
+
+            Console.WriteLine(networkImage.OuterHTML);
+            networkImage.Load();
+            
+            Console.WriteLine("\nДемонстрацію завершено!");
         }
     }
 }

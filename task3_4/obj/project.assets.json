@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\alina\\RiderProjects\\lab4\\task3\\task3.csproj",
-      "projectName": "task3",
-      "projectPath": "C:\\Users\\alina\\RiderProjects\\lab4\\task3\\task3.csproj",
+      "projectUniqueName": "C:\\Users\\alina\\RiderProjects\\lab4\\task3_4\\task3_4.csproj",
+      "projectName": "task3_4",
+      "projectPath": "C:\\Users\\alina\\RiderProjects\\lab4\\task3_4\\task3_4.csproj",
       "packagesPath": "C:\\Users\\alina\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\alina\\RiderProjects\\lab4\\task3\\obj\\",
+      "outputPath": "C:\\Users\\alina\\RiderProjects\\lab4\\task3_4\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\alina\\AppData\\Roaming\\NuGet\\NuGet.Config",
